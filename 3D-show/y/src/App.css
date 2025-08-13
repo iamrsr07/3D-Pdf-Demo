@@ -1,0 +1,66 @@
+
+.App {
+  text-align: center;
+  padding: 20px;
+ overflow: hidden;
+  
+}
+
+.book-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+  z-index: 1000; /* Ensure buttons are above book content */
+}
+
+.nav-button:hover {
+  background-color: #0056b3;
+}
+
+.prev-button {
+  left: -100px; /* Move button further left to avoid overlap */
+}
+
+.next-button {
+  right: -100px; /* Move button further right to avoid overlap */
+}
+
+.page {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1; /* Ensure pages are below buttons */
+}
+
+.page h2 {
+  color: #333;
+  margin-bottom: 20px;
+  
+}
+
+.page p {
+  color: #666;
+  padding: 0 20px;
+    font-size: 1em; /* Responsive font size */
+}
