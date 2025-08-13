@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="upload-area" id="uploadArea">
+        <div class="upload-text">📚 Upload Your PDF</div>
+        <div class="upload-hint">Click here or drag & drop your PDF file</div>
+        <input type="file" id="pdfInput" accept=".pdf">
+    </div>
+
+    <div class="loading" id="loading"></div>
+
+    <button class="nav-btn" id="prevBtn">◀</button>
+    <button class="nav-btn" id="nextBtn">▶</button>
+      
+    <div class="book-container" id="bookContainer">
+        <div class="book" id="book"></div>
+    </div>
+
+    <div class="controls" id="controls">
+        <div class="page-info" id="pageInfo">Page 1 of 1</div>
+    </div>
+
+    <button class="fab" id="fab">☰</button>
+    <div class="fab-panel" id="fabPanel">
+        <button id="fullscreen">Toggle Fullscreen</button>
+        <select id="skin">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+        </select>
+        <input type="text" id="search" placeholder="Search in PDF">
+    </div>
+
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
